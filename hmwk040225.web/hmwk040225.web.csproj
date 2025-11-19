@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\js\myjs.js" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\hmwk040225.data\hmwk040225.data.csproj" />
+  </ItemGroup>
+
+</Project>
